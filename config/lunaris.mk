@@ -141,6 +141,7 @@ PRODUCT_PACKAGES += \
     LMOFreeform \
     LMOFreeformSidebar \
     LunarisLockStyles \
+    LunarisMarkup \
     LunarisMonet \
     OmniJaws \
     OmniStyle \
